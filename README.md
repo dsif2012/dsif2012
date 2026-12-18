@@ -26,11 +26,10 @@
 | Project | PR | Highlights |
 |---|---|---|
 | [`ml-explore/mlx-lm`](https://github.com/ml-explore/mlx-lm) | [#2203](https://github.com/ml-explore/mlx-lm/pull/2203) | Mistral 5 / NemoChonk-Nano-95B-A7B architecture, custom fused Metal Gated DeltaProduct (Householder) kernel & DSA sparse attention (**72.8 tok/s** on M5 Max) |
-| [`jundot/omlx`](https://github.com/jundot/omlx) | [#6581](https://github.com/jundot/omlx/pull/6581) | Per-model `skip_vision_encoder` option for `mistral_large5` (**−3.34 GB** RAM for 48–64 GB Macs) |
 | [`OpenFormosa/BlueMagpie-TTS-v2`](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | [#6](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/6) | Apple Silicon MLX flow/text-encoder backend (**2.86×** speedup, 61.9–64.4 dB SNR) |
 
-### Merged Upstream PRs (8)
-- **[`jundot/omlx`](https://github.com/jundot/omlx)**: [#6580](https://github.com/jundot/omlx/pull/6580) — O(1) GDP snapshot rollback, native MoE combine (`moe_weighted_sum`), 1-pass wide-residual RMSNorm, fused H=4 DSA Indexer Metal kernel & verify SDPA (**+25% 8K prefill / +3% MTP decode** on M5 Ultra)
+### Merged Upstream PRs (9)
+- **[`jundot/omlx`](https://github.com/jundot/omlx)**: [#6580](https://github.com/jundot/omlx/pull/6580) O(1) GDP snapshot rollback, native MoE combine (`moe_weighted_sum`), 1-pass wide-residual RMSNorm, fused H=4 DSA Indexer Metal kernel & verify SDPA (**+25% 8K prefill / +3% MTP decode** on M5 Ultra); [#6581](https://github.com/jundot/omlx/pull/6581) per-model `skip_vision_encoder` / Memory Saving option (**−3.34 GB** RAM for 48–64 GB Macs)
 - **[`OpenFormosa/BlueMagpie-TTS-v2`](https://github.com/OpenFormosa/BlueMagpie-TTS-v2)**: [#2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/2) Fast Euler ODE sampling (**2.9×** speedup on RTX 4090), [#5](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/5) speech intelligibility/speaker/acoustic evaluation suite
 - **[`OpenFormosa/BlueMagpie-TTS`](https://github.com/OpenFormosa/BlueMagpie-TTS)**: [#7](https://github.com/OpenFormosa/BlueMagpie-TTS/pull/7), [#8](https://github.com/OpenFormosa/BlueMagpie-TTS/pull/8) — Apple Silicon MLX backend (**3.5×** faster), int8/int4 quantization, CLI & batch inference
 - **[`OpenFormosa/Barbet`](https://github.com/OpenFormosa/Barbet)**: [#1](https://github.com/OpenFormosa/Barbet/pull/1), [#2](https://github.com/OpenFormosa/Barbet/pull/2) — MLX backend for Taiwanese Mandarin/Hokkien/Hakka acoustic front-end
