@@ -1,52 +1,60 @@
-# Tseng Kuang (日廣)
+# Hi, I'm Tseng Kuang (曾曠 / 日廣)
 
-AI systems & local inference engineer based in Taiwan (M.S. in CS, National University of Tainan). Focused on **Apple Silicon (MLX / Metal)**, **custom GPU kernels**, **post-training quantization (MXFP4 / oQ)**, and **production LLM & Voice AI systems**.
+**Full-Stack AI Systems Engineer** based in Taiwan — building end-to-end web/mobile products and production AI systems from **hardware procurement & model fine-tuning/deployment** to **real-time Voice AI**, a **3,800+ player commercial AI game**, and **Apple Silicon MLX / Metal open-source kernels**.
 
-- Hugging Face: [huggingface.co/dsif2012](https://huggingface.co/dsif2012) · LinkedIn: [linkedin.com/in/kuangtseng](https://www.linkedin.com/in/kuangtseng/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-dsif2012-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/dsif2012)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kuangtseng-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuangtseng/)
+[![Mugen Trial Space](https://img.shields.io/badge/Product-Mugen%20Trial%20Space-10B981)](https://mugentrialspace.com/)
 
 ---
 
-### Selected Open-Source Contributions
+## Full-Stack & Production AI Systems
 
-#### Merged
-| Project | PR | Summary |
+- **[Mugen Trial Space (無限試煉空間)](https://mugentrialspace.com/)** *(Co-Founder)* — Commercial AI-agent narrative game with **3,800+ registered players** and **10,000+ turns/hour** capacity on Cloudflare Workers / Durable Objects / D1, pairing cloud LLMs with self-trained local decision models to control per-turn latency and cost.
+- **Full-Stack Web & Cross-Platform Apps** — End-to-end architecture, UI/backend, payment integration, and cloud deployment across Next.js, Vue, TypeScript, FastAPI, Refine, Flutter, and React Native (including company web platform [shacom.tw](https://shacom.tw/), internal ops dashboards, and client apps).
+- **FinTech AI, Model Fine-Tuning & Hardware Deployment** *(Data & AI Engineer, 3+ yrs)* — Solely owned the full lifecycle from **GPU / Apple Silicon hardware sizing & procurement** through **model fine-tuning, quantization, and production serving**:
+  - **Credit Risk & Scheduled Review**: Cut review turnaround from days to **< 1 hour**, reducing default rate by **70%**.
+  - **Real-Time Voice AI Telephony**: Self-hosted multi-line SIP server, custom Answering Machine Detection (AMD), fine-tuned local routing models, and streaming ASR / LLM / TTS in production.
+  - **High-Throughput Data & Retrieval**: Hybrid cloud-local multi-model pipeline (**10,000+ tasks/hr**), Redis Stack feature search (minutes → **< 3 s**), CNN-assisted web scraping, and OCR/ASR + LLM extraction.
+- **NextEdge AI Studio** *(Co-Founder)* & Technical Advisor for **Qitu (歧途)** and **SausageMenu** — custom LINE/voice AI agents, local deployment & hardware advisory, and full-stack product delivery.
+
+---
+
+## Open-Source Contributions & Local Inference (MLX / Metal)
+
+### Active Pull Requests
+| Project | PR | Highlights |
 |---|---|---|
-| [OpenFormosa/BlueMagpie-TTS-v2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | [#5](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/5) | Faster Euler flow sampling & GPU watermark (RTX 4090 median `0.59 s → 0.20 s`, 127 dB SNR in fp32) |
-| [OpenFormosa/BlueMagpie-TTS-v2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | [#9](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/9), [#2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/2) | Cross-pause pitch reset evaluation metric (`eval/pitch_reset.py`) & release loader fixes |
-| [OpenFormosa/Barbet](https://github.com/OpenFormosa/Barbet) | [#7](https://github.com/OpenFormosa/Barbet/pull/7) | Apple Silicon MLX inference backend (`barbet.mlx`) with int8 / int4 quantization |
-| [OpenFormosa/blackbear-asr](https://github.com/OpenFormosa/blackbear-asr) | [#8](https://github.com/OpenFormosa/blackbear-asr/pull/8), [#15](https://github.com/OpenFormosa/blackbear-asr/pull/15) | MLX Barbet decoder for Apple Silicon + long-run finetuning safeguards (alignment checks, OOM halving, resume) |
-| [OpenFormosa/BlueMagpie-TTS](https://github.com/OpenFormosa/BlueMagpie-TTS) | [#1](https://github.com/OpenFormosa/BlueMagpie-TTS/pull/1) | MLX int4 lite path, streaming, batched inference & speaking-rate control |
+| [`ml-explore/mlx-lm`](https://github.com/ml-explore/mlx-lm) | [#2203](https://github.com/ml-explore/mlx-lm/pull/2203) | Mistral 5 / NemoChonk-Nano-95B-A7B architecture, custom fused Metal Gated DeltaProduct (Householder) kernel & DSA sparse attention (**72.8 tok/s** on M5 Max) |
+| [`jundot/omlx`](https://github.com/jundot/omlx) | [#6580](https://github.com/jundot/omlx/pull/6580) | O(1) GDP snapshot rollback (**2.56×**), fused H=4 DSA Indexer Metal kernel (**2.7×–3.5×** at 32K), Flash SDPA verify (**+11%** 16K MTP e2e; **98.2 tok/s** live serving) |
+| [`jundot/omlx`](https://github.com/jundot/omlx) | [#6581](https://github.com/jundot/omlx/pull/6581) | Per-model `skip_vision_encoder` option for `mistral_large5` (**−3.34 GB** RAM for 48–64 GB Macs) |
+| [`OpenFormosa/BlueMagpie-TTS-v2`](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | [#6](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/6) | Apple Silicon MLX flow/text-encoder backend (**2.86×** speedup, 61.9–64.4 dB SNR) |
 
-#### In Review (Open)
-| Project | PR | Summary |
-|---|---|---|
-| [ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm) | [#2203](https://github.com/ml-explore/mlx-lm/pull/2203) | Mistral 5 / NemoChonk-Nano-95B-A7B text architecture with fused Metal GDP Householder kernel (`72.8 tok/s` on M5 Max) |
-| [jundot/omlx](https://github.com/jundot/omlx) | [#6580](https://github.com/jundot/omlx/pull/6580) | `mistral_large5` MTP verify, O(1) snapshot rollback, fused H=4 DSA indexer & wide-residual kernels (`+11%` at 16K context) |
-| [jundot/omlx](https://github.com/jundot/omlx) | [#6581](https://github.com/jundot/omlx/pull/6581) | Per-model `skip_vision_encoder` load option for text-only VLM serving (`-3.34 GB` RAM on 95B checkpoints) |
-| [OpenFormosa/BlueMagpie-TTS-v2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2) | [#6](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/6) | Apple Silicon MLX backend for flow + Barbet encoder (`2.86×` speedup, `61.9–64.4 dB` SNR with per-frame tail guidance & CFG schedules) |
+### Merged Upstream PRs (7)
+- **[`OpenFormosa/BlueMagpie-TTS-v2`](https://github.com/OpenFormosa/BlueMagpie-TTS-v2)**: [#2](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/2) Fast Euler ODE sampling (**2.9×** speedup on RTX 4090), [#5](https://github.com/OpenFormosa/BlueMagpie-TTS-v2/pull/5) speech intelligibility/speaker/acoustic evaluation suite
+- **[`OpenFormosa/BlueMagpie-TTS`](https://github.com/OpenFormosa/BlueMagpie-TTS)**: [#7](https://github.com/OpenFormosa/BlueMagpie-TTS/pull/7), [#8](https://github.com/OpenFormosa/BlueMagpie-TTS/pull/8) — Apple Silicon MLX backend (**3.5×** faster), int8/int4 quantization, CLI & batch inference
+- **[`OpenFormosa/Barbet`](https://github.com/OpenFormosa/Barbet)**: [#1](https://github.com/OpenFormosa/Barbet/pull/1), [#2](https://github.com/OpenFormosa/Barbet/pull/2) — MLX backend for Taiwanese Mandarin/Hokkien/Hakka acoustic front-end
+- **[`OpenFormosa/BlackBear-ASR`](https://github.com/OpenFormosa/BlackBear-ASR)**: [#6](https://github.com/OpenFormosa/BlackBear-ASR/pull/6) — Apple Silicon MLX inference + int8/int4 quantization
 
----
-
-### Hugging Face Releases
-
-Maintaining Apple Silicon MLX & oMLX quantized checkpoints (with Lightning MTP & multimodal vision support) at [**huggingface.co/dsif2012**](https://huggingface.co/dsif2012):
-
-- **NemoChonk-Nano-95B-A7B (oMLX oQ + MTP + Vision)**: `oQ4e-mtp` (96/128 GB), `oQ3e-mtp` (64 GB), `oQ2e-mtp` (48/64 GB) — both Original Preview and Uncensored variants
-- **NemoChonk-Nano-95B-A7B (mlx-lm pure-text)**: Lossless MXFP4 experts + MXFP8/BF16 trunk + MTP
-- **Qwen4-35B-A3B (oMLX oQ + MTP)**: `oQ4e-mtp` / `oQ3e-mtp` / `oQ6e-mtp` series
+### Hugging Face Releases ([`dsif2012`](https://huggingface.co/dsif2012))
+- **[NemoChonk-Nano-95B-A7B · oMLX oQ + MTP + Vision](https://huggingface.co/collections/dsif2012/nemochonk-nano-95b-a7b-mlx-mtp-6b24355420354b8287418de9)** — 6 official oMLX oQ checkpoints (`oQ4e` / `oQ3e` / `oQ2e` × Preview & Uncensored) spanning 48–128 GB Apple Silicon Macs.
+- **Qwen4-35B-A3B** MLX/oMLX quantized releases (`oQ4e`/`oQ3e` + MTP).
 
 ---
 
-### Production AI Systems & Shipped Products
+## Awards, Publications & Certifications
 
-- **Enterprise FinTech AI & Data Systems (3+ yrs, sole contributor)**: Automated credit-risk scoring (turnaround days → <1 hr, default rate `-70%`); end-to-end SIP Voice AI agent (self-hosted SIP + AMD + local fine-tuned ASR/LLM/TTS); hybrid cloud/local multi-model pipeline (`10,000+` jobs/hr) & Redis Stack feature retrieval (`minutes → <3 s`).
-- **Mugen Trial Space ([mugentrialspace.com](https://mugentrialspace.com/))** — *Co-Founder*: Commercialized AI-agent interactive RPG (`3,800+` registered players, `10,000+` turns/hr capacity) with server-authoritative state adjudication, long-term memory, and inference cost routing.
-- **Nextedge AI Studio** — *Co-Founder*: Custom AI agents, technical advisory, and shipped apps (SausageMenu, KeyPairDrop WebRTC E2E encrypted P2P transfer).
+- **MODA AIGO Rising Star Cup (數位發展部 113 年度 AIGO 潛力新星盃)**: **Excellence Award (優等獎)** *(AI speech analysis for teaching quality)* & **Potential Award (潛力獎)**.
+- **AIdea Singing-to-Score Competition**: Top 10%.
+- **Publications & Speaking**:
+  - **IEEE ICASI 2022 (Oral Presentation)**: *"Enhancing Natural Language Inference of Cross-lingual N-shot Transfer with Multilingual Data"*
+  - **TANET 2020 Best Paper Award (優秀論文獎)**: *"Indoor Positioning Based on Channel State Information and CNN"*
+  - **TSGDF (Taiwan Student Game Developers Forum)** Speaker & Founding President, Tunghai Univ. Game Dev Club.
+- **Certifications**: **iPAS AI Application Planner** — Associate (2025-12) & Intermediate (2026-06).
 
 ---
 
-### Publications & Credentials
+## Tech Stack
+`Python` · `TypeScript` · `Next.js` · `Vue` · `FastAPI` · `Flutter` · `React Native` · `Cloudflare Workers / DO / D1` · `Apple MLX` · `Metal` · `PyTorch` · `Fine-Tuning & Quantization` · `Redis Stack` · `SIP / ASR / TTS` · `Docker`
 
-- **IEEE ICASI 2022** — First Author · **TANET30** — Best Paper Award
-- **iPAS Certified AI Application Planner** (Intermediate & Associate, MOEA Taiwan)
-- **M.S. in Computer Science**, National University of Tainan · **B.S. in Computer Science**, Tunghai University
+*Available for remote part-time / freelance full-stack development, custom AI systems/agents, local model deployment & hardware sizing, and technical consulting (excluding security audit / pentesting engagements).*
