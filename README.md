@@ -1,6 +1,6 @@
 # Hi, I'm Tseng Kuang (曾曠 / 日廣)
 
-**Full-Stack AI Systems Engineer** based in Taiwan — building end-to-end web/mobile products and production AI systems from **hardware procurement & model fine-tuning/deployment** to **real-time Voice AI**, a **3,800+ player commercial AI game**, and **Apple Silicon MLX / Metal open-source kernels**.
+**Full-Stack AI Systems Engineer** based in Taiwan — building end-to-end web/mobile products and production AI systems from **hardware procurement & model fine-tuning/deployment** to **real-time Voice AI**, a **4,000+ player commercial AI game**, and **Apple Silicon MLX / Metal open-source kernels**.
 
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-dsif2012-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/dsif2012)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kuangtseng-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuangtseng/)
@@ -10,7 +10,7 @@
 
 ## Full-Stack & Production AI Systems
 
-- **[Mugen Trial Space (無限試煉空間)](https://mugentrialspace.com/)** *(Co-Founder)* — Commercial AI-agent narrative game with **3,800+ registered players** and **10,000+ turns/hour** capacity on Cloudflare Workers / Durable Objects / D1, pairing cloud LLMs with self-trained local decision models to control per-turn latency and cost.
+- **[Mugen Trial Space (無限試煉空間)](https://mugentrialspace.com/)** *(Co-Founder)* — Commercial AI-agent narrative game with **4,000+ registered players** and **10,000+ turns/hour** capacity on Cloudflare Workers / Durable Objects / D1, pairing cloud LLMs with self-trained local decision models to control per-turn latency and cost.
 - **Full-Stack Web & Cross-Platform Apps** — End-to-end architecture, UI/backend, payment integration, and cloud deployment across Next.js, Vue, TypeScript, FastAPI, Refine, Flutter, and React Native (including company web platform [shacom.tw](https://shacom.tw/), internal ops dashboards, and client apps).
 - **FinTech AI, Model Fine-Tuning & Hardware Deployment** *(Data & AI Engineer, 3+ yrs)* — Solely owned the full lifecycle from **GPU / Apple Silicon hardware sizing & procurement** through **model fine-tuning, quantization, and production serving**:
   - **Credit Risk & Scheduled Review**: Cut review turnaround from days to **< 1 hour**, reducing default rate by **70%**.
