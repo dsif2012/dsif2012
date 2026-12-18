@@ -1,8 +1,8 @@
 # Tseng Kuang (日廣)
 
-AI systems & local inference engineer based in Taiwan, focused on **Apple Silicon (MLX / Metal)**, **custom GPU kernels**, **post-training quantization (MXFP4 / oQ)**, and **low-latency LLM & speech inference**.
+AI systems & local inference engineer based in Taiwan (M.S. in CS, National University of Tainan). Focused on **Apple Silicon (MLX / Metal)**, **custom GPU kernels**, **post-training quantization (MXFP4 / oQ)**, and **production LLM & Voice AI systems**.
 
-- Hugging Face: [huggingface.co/dsif2012](https://huggingface.co/dsif2012)
+- Hugging Face: [huggingface.co/dsif2012](https://huggingface.co/dsif2012) · LinkedIn: [linkedin.com/in/kuangtseng](https://www.linkedin.com/in/kuangtseng/)
 
 ---
 
@@ -37,8 +37,16 @@ Maintaining Apple Silicon MLX & oMLX quantized checkpoints (with Lightning MTP &
 
 ---
 
-### Technical Focus
+### Production AI Systems & Shipped Products
 
-- **Inference & Kernels**: Apple MLX, custom Metal kernels, speculative decoding (Lightning MTP / Eagle-style heads), hybrid linear/sparse attention (Gated DeltaProduct, DSA)
-- **Quantization**: OCP MXFP4 / MXFP8, oMLX oQe (imatrix + Gram refinement), mixed-precision MoE deployment
-- **Speech & Multimodal**: Flow-matching TTS, ASR decoding, Pixtral VLM serving
+- **Enterprise FinTech AI & Data Systems (3+ yrs, sole contributor)**: Automated credit-risk scoring (turnaround days → <1 hr, default rate `-70%`); end-to-end SIP Voice AI agent (self-hosted SIP + AMD + local fine-tuned ASR/LLM/TTS); hybrid cloud/local multi-model pipeline (`10,000+` jobs/hr) & Redis Stack feature retrieval (`minutes → <3 s`).
+- **Mugen Trial Space ([mugentrialspace.com](https://mugentrialspace.com/))** — *Co-Founder*: Commercialized AI-agent interactive RPG (`3,800+` registered players, `10,000+` turns/hr capacity) with server-authoritative state adjudication, long-term memory, and inference cost routing.
+- **Nextedge AI Studio** — *Co-Founder*: Custom AI agents, technical advisory, and shipped apps (SausageMenu, KeyPairDrop WebRTC E2E encrypted P2P transfer).
+
+---
+
+### Publications & Credentials
+
+- **IEEE ICASI 2022** — First Author · **TANET30** — Best Paper Award
+- **iPAS Certified AI Application Planner** (Intermediate & Associate, MOEA Taiwan)
+- **M.S. in Computer Science**, National University of Tainan · **B.S. in Computer Science**, Tunghai University
