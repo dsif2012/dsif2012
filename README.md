@@ -43,6 +43,7 @@
 
 ## Awards, Publications & Certifications
 
+- **[BackdoorCTF 2026](https://ctftime.org/event/3472/)** *(CTFtime Weight 77.38, Open / LLM-Assisted Division)*: **#56 / 1,366 registered teams** (**#56 / 975 scored**, **25/30 challenges solved**, **9,343 pts**; 100% Pwn & Rev clear) — [Writeups & Technical Summary](https://github.com/dsif2012/backdoorctf-2026-writeups).
 - **MODA AIGO Rising Star Cup (數位發展部 113 年度 AIGO 潛力新星盃)**: **Excellence Award (優等獎)** *(AI speech analysis for teaching quality)* & **Potential Award (潛力獎)**.
 - **AIdea Singing-to-Score Competition**: Top 10%.
 - **Publications & Speaking**:
